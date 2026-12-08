@@ -1,34 +1,42 @@
-# 👋 Welcome to My GitHub!
+# Anis Bouslama
 
-## About Me
+**Software Engineering MSc student | Backend development | Python and C++**
 
-Hello! I'm Anis, a passionate applied maths student with a keen interest in desktop developement. I love building efficient, scalable, and innovative solutions through code. 
+I completed a bachelor's degree in Applied Mathematics and Computer Science at Peter the Great St. Petersburg Polytechnic University (SPbPU). I am currently pursuing an MSc in Software Engineering (09.04.04) at SPbPU's Institute of Computer Science and Cybersecurity (ICCS). My track is [«Основы анализа и разработки приложений с большими объемами распределенных данных»](https://iccs.spbstu.ru/edu/09.04.04/09.04.04_02/).
 
-- 💻 Currently working on **online university chatrooms**
-- 🎯 Exploring **network developement**
-- 📖 Constantly learning and improving in **algorithms & optimizations**
-- 🚀 Open to collaborations on exciting projects!
+I work mainly with backend services, relational databases and C++. My project work includes external API integrations, hierarchical data models, data-integrity checks, algorithmic code and Linux-based tooling. I am interested in backend and systems-oriented software engineering roles.
 
-## 🔧 Tech Stack
+## Selected projects
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### [Adrobot](https://github.com/Kampott/keitaro-app)
 
-## 📊 GitHub Stats
+A web application for creating and managing Keitaro campaigns through its Admin API. The backend uses FastAPI, SQLAlchemy and PostgreSQL; the frontend uses React and TypeScript. The application keeps a local copy of campaign data and implements Fetch/Upload synchronization, revision tracking, conflict checks and transactional updates. The repository includes a backend test suite and operational documentation.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kampott&layout=compact&theme=github_dark)
+### [ComponentDB](https://github.com/Kampott/ComponentDB)
 
-## 📫 Connect with Me
+A database-driven system for managing hierarchical electronic-component data and calculating reliability. It combines a FastAPI and PostgreSQL backend with C++ components for reliability calculations and PostgreSQL backup operations over gRPC. The data model includes Types, Objects and Instances, with Nested Set indexing and SHA-256-based integrity snapshots.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D0%B0%D0%BD%D0%B8%D1%81-%D0%B1%D1%83%D1%81%D0%BB%D0%B0%D0%BC%D0%B0-531649217/)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://drive.google.com/file/d/1mBbfCCcmvzXnaSZfqSOum-s5VFiwCC_P/view?usp=sharing)  
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kampotte)
-[![GMail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anis.bouslama.ru@gmail.com)
+### C++ projects
+
+- [Simplex Linear Programming Solver](https://github.com/Kampott/CPP-Simplex-Linear-Programming-Solver): a C++20 implementation of the simplex method, including problem canonicalization and artificial-basis construction.
+- [Traffic Analyzer](https://github.com/Kampott/Traffic-Analyzer): a C++17/libpcap packet-capture utility with a Python script for aggregating traffic statistics from CSV output.
+- [Runtime Calculator](https://github.com/Kampott/CPP-Calculator-App): a C++17 expression calculator that loads additional unary and binary operators from DLL plugins at runtime.
+
+## Technologies
+
+- **Backend:** Python, FastAPI, SQLAlchemy, REST APIs, pytest
+- **Databases:** PostgreSQL, SQL, Alembic
+- **C++ and systems:** C++17/20/23, CMake, gRPC, Protocol Buffers, libpcap
+- **Development environment:** Linux, Docker, Docker Compose, Git
+- **Frontend:** React, TypeScript, JavaScript
+
+## Education
+
+- **MSc, Software Engineering (09.04.04)**, Peter the Great St. Petersburg Polytechnic University, Institute of Computer Science and Cybersecurity. Track: [«Основы анализа и разработки приложений с большими объемами распределенных данных»](https://iccs.spbstu.ru/edu/09.04.04/09.04.04_02/).
+- **BSc, Applied Mathematics and Computer Science**, Peter the Great St. Petersburg Polytechnic University, completed.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/%D0%B0%D0%BD%D0%B8%D1%81-%D0%B1%D1%83%D1%81%D0%BB%D0%B0%D0%BC%D0%B0-531649217/)
+- [Telegram](https://t.me/kampotte)
+- [Email](mailto:anis.bouslama.ru@gmail.com)
